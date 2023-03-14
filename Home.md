@@ -30,5 +30,19 @@ Optionally before sending the ships, you can assign a crew for each ship. Crews 
 1. Click the Select button
 
 
+## Repairing Ships
+![Repairing Ships](https://ik.imagekit.io/astroverse/Repairing_Ships.png?updatedAt=1678803812425)
+
+1. Select the ship you want to repair
+1. Click Repair
+1. The cost of repair is listed above the button
+
+## Upgrading Ships
+![Upgrading Ships](https://ik.imagekit.io/astroverse/Upgrading_Ships.png?updatedAt=1678803932605)
+
+1. Select the ship you want to upgrade
+1. Click Upgrade
+1. The cost of the upgrade is listed above the button
+
 
 
